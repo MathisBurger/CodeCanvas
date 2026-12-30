@@ -8,7 +8,7 @@ require (
 	github.com/knadh/koanf/maps v0.1.1
 	github.com/runabol/tork v0.1.97
 	github.com/sethvargo/go-envconfig v1.1.0
-	go.mongodb.org/mongo-driver v1.17.1
+	go.mongodb.org/mongo-driver v1.17.7
 	google.golang.org/grpc v1.67.1
 	google.golang.org/protobuf v1.35.1
 )
